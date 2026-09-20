@@ -25,3 +25,4 @@ jobs:
       - name: Sign
         run: |
           PYTHONUNBUFFERED=1 ./sign.py
+
